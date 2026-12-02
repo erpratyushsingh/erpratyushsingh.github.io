@@ -5,9 +5,10 @@ import {
   Database,
   GitBranch,
   Layers3,
+  Sparkles,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
-import { skillCategories, type SkillCategory } from "../data/portfolio";
+import { profile, skillCategories, type SkillCategory } from "../data/portfolio";
 
 export interface SkillsProps {
   categories?: SkillCategory[];
@@ -19,6 +20,7 @@ const categoryIcons: LucideIcon[] = [
   Cloud,
   Database,
   Layers3,
+  Sparkles,
   GitBranch,
 ];
 
@@ -61,6 +63,31 @@ function Skills({ categories = skillCategories }: SkillsProps) {
               </article>
             );
           })}
+        </div>
+
+        <div className="mt-12 grid gap-8 border-t border-white/[0.07] pt-8 lg:grid-cols-[1fr_auto]">
+          <div>
+            <h3 className="text-sm font-medium text-white">
+              Certifications & training
+            </h3>
+            <div className="mt-4 flex flex-wrap gap-2">
+              {profile.certifications.map((certification) => (
+                <span key={certification} className="skill-pill">
+                  {certification}
+                </span>
+              ))}
+            </div>
+          </div>
+          <div>
+            <h3 className="text-sm font-medium text-white">Recognition</h3>
+            <div className="mt-4 flex flex-wrap gap-2">
+              {profile.recognition.map((item) => (
+                <span key={item} className="skill-pill">
+                  {item}
+                </span>
+              ))}
+            </div>
+          </div>
         </div>
       </div>
     </section>

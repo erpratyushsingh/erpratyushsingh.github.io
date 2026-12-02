@@ -42,21 +42,23 @@ function Experience({ items = experience }: ExperienceProps) {
                     0{index + 1}
                   </span>
                 </div>
-                <ul className="mt-6 space-y-3">
-                  {item.highlights.map((highlight) => (
-                    <li
-                      key={highlight}
-                      className="flex gap-3 text-sm leading-7 text-slate-400"
-                    >
-                      <ArrowUpRight
-                        size={16}
-                        className="mt-1.5 shrink-0 text-mint/70"
-                        aria-hidden="true"
-                      />
-                      <span>{highlight}</span>
-                    </li>
-                  ))}
-                </ul>
+                {item.highlights.length > 0 && (
+                  <ul className="mt-6 space-y-3">
+                    {item.highlights.map((highlight) => (
+                      <li
+                        key={highlight}
+                        className="flex gap-3 text-sm leading-7 text-slate-400"
+                      >
+                        <ArrowUpRight
+                          size={16}
+                          className="mt-1.5 shrink-0 text-mint/70"
+                          aria-hidden="true"
+                        />
+                        <span>{highlight}</span>
+                      </li>
+                    ))}
+                  </ul>
+                )}
               </div>
             </article>
           ))}

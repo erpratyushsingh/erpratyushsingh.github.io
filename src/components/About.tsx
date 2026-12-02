@@ -20,8 +20,8 @@ function About({ description = profile.summary }: AboutProps) {
           <div className="space-y-5 text-base leading-8 text-slate-400">
             <p>
               With more than {profile.yearsExperience} years in software
-              engineering, I have contributed to products across healthcare,
-              telecom, and enterprise digital transformation.
+              engineering, I have contributed to enterprise products across
+              healthcare, telecom, manufacturing, and digital transformation.
             </p>
             <p>
               {description} I enjoy untangling complex systems: modernizing

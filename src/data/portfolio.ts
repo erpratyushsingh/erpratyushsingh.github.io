@@ -9,6 +9,8 @@ export interface Profile {
   githubUrl: string;
   yearsExperience: string;
   education: string;
+  certifications: string[];
+  recognition: string[];
 }
 
 export interface ExperienceItem {
@@ -35,15 +37,23 @@ export interface ProjectItem {
 export const profile: Profile = {
   name: "Pratyush Singh",
   role: "Technical Lead",
-  headline: "Cloud & Solution Architecture | Azure, .NET & Microservices",
+  headline: "Full Stack .NET & Azure AI | React | Microservices | Generative AI",
   summary:
-    "I modernize enterprise software with cloud-native .NET, Azure, and event-driven architecture, building reliable systems and enabling teams to deliver at scale.",
-  location: "Bengaluru, India",
+    "I design and deliver enterprise applications with .NET, React, Azure, microservices, and event-driven architecture. With 8+ years across healthcare, telecom, manufacturing, and digital transformation, I build scalable distributed systems and lead modernization. My current focus is exploring Generative AI with Microsoft Copilot, Azure OpenAI, AI agents, and RAG.",
+  location: "Bengaluru, Karnataka, India",
   email: "erpratyushsingh08@gmail.com",
   linkedInUrl: "https://www.linkedin.com/in/pratzz/",
   githubUrl: "https://github.com/erpratyushsingh",
   yearsExperience: "8+",
   education: "B.E. in Information Technology - UIET, Panjab University",
+  certifications: [
+    "EF Standardized English Test: Quick English Check (B1/B2)",
+    "Data Science Hands-On with Open Source Tools",
+    "Problem Solving (Basic)",
+    "Infosys Campus Connect",
+    "Basic Commands in Linux Shell",
+  ],
+  recognition: ["L&T Technology Services Scholarship"],
 };
 
 export const experience: ExperienceItem[] = [
@@ -51,50 +61,48 @@ export const experience: ExperienceItem[] = [
     role: "Technical Lead",
     company: "KPMG India",
     period: "May 2026 - Present",
-    location: "Bengaluru, India",
-    highlights: [
-      "Leading digital transformation for a global automotive leader, designing cloud-native solutions to improve production pipeline efficiency.",
-      "Turning complex requirements into scalable technical architectures while partnering with cross-functional teams and mentoring engineers.",
-    ],
+    location: "Bengaluru, Karnataka, India",
+    highlights: [],
   },
   {
     role: "Senior Software Engineer",
-    company: "Meritech Software Pvt. Ltd.",
+    company: "Meritech Co., Ltd.",
     period: "April 2022 - April 2026",
-    location: "Mohali, Punjab, India",
+    location: "Sahibzada Ajit Singh Nagar, Punjab, India",
     highlights: [
       "Led modernization of the Centra-SD platform, decomposing a monolith into .NET microservices on Microsoft Azure.",
-      "Designed event-driven data flows with Kafka and Azure messaging, and built high-throughput telemetry pipelines with Event Hubs and MQTT.",
-      "Improved platform resilience with AKS, Azure Key Vault, and asynchronous processing; recognized with a Certificate of Appreciation.",
+      "Designed event-driven data flows with Kafka and Azure Service Bus, and built high-throughput telemetry pipelines with Azure Event Hubs and MQTT.",
+      "Developed cloud-native services with ASP.NET Core, Azure Functions, and Worker Services; containerized and orchestrated workloads with AKS.",
+      "Integrated Azure Key Vault for secure secret management and received a Certificate of Appreciation for cloud modernization and platform engineering.",
     ],
   },
   {
     role: "Software Engineer",
-    company: "Meritech Software Pvt. Ltd.",
+    company: "Meritech Co., Ltd.",
     period: "December 2019 - March 2022",
-    location: "Mohali, Punjab, India",
+    location: "Sahibzada Ajit Singh Nagar, Punjab, India",
     highlights: [
-      "Built full-stack features and REST APIs for Centra-SD, a mobile network quality monitoring and analytics platform.",
-      "Delivered network telemetry, device-management, and visualization capabilities; introduced micro-frontend patterns for more modular delivery.",
-      "Optimized SQL Server and PostgreSQL workloads and contributed to AWS S3-backed data storage.",
+      "Developed full-stack features with .NET Core, C#, AngularJS, and React for Centra-SD, a mobile network quality monitoring platform.",
+      "Built REST APIs for telemetry aggregation, device management, and analytics, and delivered network performance visualization features.",
+      "Introduced micro-frontend architecture, optimized SQL Server and PostgreSQL workloads, and used AWS S3 for network monitoring data.",
     ],
   },
   {
     role: "Software Engineer",
     company: "PatientBond",
     period: "July 2018 - November 2019",
-    location: "Mohali, Punjab, India",
+    location: "Sahibzada Ajit Singh Nagar, Punjab, India",
     highlights: [
-      "Delivered healthcare web application features across vFormity Moving, vFormity Sport, and the PB Integrated Dashboard.",
+      "Delivered features across vFormity Moving, vFormity Sport, and the PB Integrated Dashboard for patient engagement, communication, analytics, and workflow automation.",
       "Built ASP.NET MVC and C# applications, REST and SOAP integrations, and responsive interfaces with HTML, CSS, Bootstrap, and jQuery.",
-      "Improved SQL Server queries and stored procedures while supporting testing, troubleshooting, and production releases.",
+      "Improved SQL Server queries and stored procedures, and supported requirements analysis, testing, troubleshooting, and production releases with product, architecture, and QA teams.",
     ],
   },
   {
     role: "Research and Development Intern",
     company: "Quark Software Inc.",
     period: "January 2018 - June 2018",
-    location: "Mohali, Punjab, India",
+    location: "Sahibzada Ajit Singh Nagar, Punjab, India",
     highlights: [
       "Contributed features to Quark XML Author, an enterprise tool for creating structured XML documentation.",
       "Built .NET and WPF functionality and XML/XSLT publishing workflows, including importing web content into structured documents.",
@@ -166,7 +174,16 @@ export const skillCategories: SkillCategory[] = [
       "MQTT",
       "System Design",
       "Cloud-Native Architecture",
-      "Generative AI",
+    ],
+  },
+  {
+    title: "Generative AI",
+    skills: [
+      "Microsoft Copilot",
+      "Azure OpenAI",
+      "Prompt Engineering",
+      "AI Agents",
+      "Retrieval-Augmented Generation (RAG)",
     ],
   },
   {
